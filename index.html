@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colégio Estadual Professor Mariano Camilo Paganoto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="logo-area">
+            <img src="img/Logo.jpg" alt="Logo do Colégio">
+            <span>Colégio Paganoto</span>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="contato.html">Contato</a>
+            <a href="professores.html">Professores</a>
+            <a href="calendario.html" class="ativo">Calendário</a>
+        </nav>
+    </header>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-texto">
+                <h1>Educação com propósito, acolhimento e futuro</h1>
+                <p>
+                    O Colégio Estadual Professor Mariano Camilo Paganoto oferece educação de qualidade desde 1986 no Jardim Petrópolis, formando cidadãos conscientes e preparados para o futuro.
+                </p>
+                <a href="contato.html" class="botao">Entre em Contato</a>
+            </div>
+            <div class="hero-imagem">
+                <!-- 2. Imagem da dobra superior (Hero) configurada com prioridade alta de carregamento -->
+                <img src="img/escola-hero.jpg" alt="Fachada do Colégio Estadual Professor Mariano Camilo Paganoto" width="800" height="500" fetchpriority="high">
+            </div>
+        </section>
+        
+        <!-- Sobre o Colégio -->
+        <section class="sobre">
+            <div class="container">
+                <h2>Sobre o Colégio</h2>
+                <p>
+                    Fundado em 27 de janeiro de 1986, o Colégio Estadual Professor Mariano Camilo Paganoto é uma instituição tradicional de Foz do Iguaçu. Oferecemos Ensino Fundamental e Médio com excelência, merenda escolar e um ambiente acolhedor.
+                </p>
+                <!-- 3. Adicionado loading="lazy" para economizar internet do usuário e acelerar o site -->
+                <img src="img/alunos-sala.jpg" alt="Alunos estudando em sala de aula no Colégio Paganoto" class="img-sobre" width="600" height="400" loading="lazy">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p><strong>Colégio Estadual Professor Mariano Camilo Paganoto</strong> © 2026</p>
+        <p>Rua Gaspar, 447 - Jardim Petrópolis, Foz do Iguaçu - PR | (45) 3524-4371 Lucas Rafael Rosseto Schardosin N:21 2DS</p>
+    </footer>
+</body>
+</html>
